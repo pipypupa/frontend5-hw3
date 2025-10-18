@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1e0700a2-5183-4291-85cc-2065a036a683",
+    "type": "invoice",
+    "amount": "125.00",
+    "currency": "USD"
+  },
+  {
+    "id": "a30f821b-4d25-4ff0-abdd-e340b3f0dd2e",
+    "type": "withdrawal",
+    "amount": "85.00",
+    "currency": "USD"
+  },
+  {
+    "id": "44dca67a-8e5a-4798-bf8e-b15afd59c3dc",
+    "type": "deposit",
+    "amount": "350.00",
+    "currency": "USD"
+  },
+  {
+    "id": "ea8ed3dc-2b68-4a53-905a-53ecb0adef33",
+    "type": "payment",
+    "amount": "45.00",
+    "currency": "EUR"
+  }
+]
